@@ -1,0 +1,6 @@
+.vue-dropdown {
+    z-index: 9999;
+    max-height: 100px !important;
+    overflow: auto !important;
+    margin-bottom: 20px;
+}

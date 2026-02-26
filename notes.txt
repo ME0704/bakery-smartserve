@@ -1,0 +1,3 @@
+salt	1007
+
+ <number-input-formatted id="name" v-model="props.form.quantity"/>
